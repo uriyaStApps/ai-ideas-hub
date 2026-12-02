@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Ideas Hub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Login -->
+  <section id="login-view" class="center hidden">
+    <div class="card login-card">
+      <h1>AI Ideas Hub</h1>
+      <p class="muted">מרכז משותף לרעיונות AI: פרויקטים, מי עושה מה, ומה הרעיון.</p>
+      <button id="login-btn" class="btn primary">התחבר עם Google</button>
+    </div>
+  </section>
+
+  <!-- No access -->
+  <section id="denied-view" class="center hidden">
+    <div class="card login-card">
+      <h2>אין הרשאה</h2>
+      <p>החשבון <b id="denied-email"></b> לא נמצא ברשימת המורשים.</p>
+      <p class="muted">בקש ממנהל המערכת להוסיף אותך.</p>
+      <button class="btn logout-btn">התנתק</button>
+    </div>
+  </section>
+
+  <!-- App -->
+  <section id="app-view" class="hidden">
+    <header class="topbar">
+      <div class="brand">AI Ideas Hub</div>
+      <div class="user">
+        <span id="user-name"></span>
+        <button class="btn small logout-btn">התנתק</button>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <button id="new-project-btn" class="btn primary full">+ פרויקט חדש</button>
+        <input id="project-search" class="input" placeholder="חיפוש פרויקט...">
+        <ul id="project-list" class="project-list"></ul>
+      </aside>
+
+      <main id="main" class="main">
+        <div class="empty muted">בחר פרויקט מהרשימה או צור פרויקט חדש.</div>
+      </main>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div id="modal" class="modal hidden">
+    <div class="card modal-card">
+      <h3 id="modal-title"></h3>
+      <form id="modal-form"></form>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
